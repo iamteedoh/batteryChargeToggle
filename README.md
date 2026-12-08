@@ -6,6 +6,14 @@
 [![Patreon](https://img.shields.io/badge/Patreon-support-f96854?logo=patreon)](https://patreon.com/iamteedoh)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamteedoh)
 
+> [!IMPORTANT]
+> **Contribution & Maintenance Policy:** This project is solo-maintained on a best-effort basis.
+> - **Bug fixes only:** Pull requests are only accepted for bugs that have a **confirmed** GitHub Issue first.
+> - **Feature requests:** Share ideas in [GitHub Discussions (Ideas)](https://github.com/iamteedoh/batteryChargeToggle/discussions/categories/ideas) — unsolicited feature PRs will be closed without review.
+> - **Want custom features?** Forking under the GPLv3 license is welcomed and encouraged (forks are self-supported).
+>
+> Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
+
 A Bash tool for Linux laptops that switches between battery charging modes and
 displays a detailed, colorful battery report — complete with an ASCII title
 banner and a live charge gauge. It runs both interactively (a menu) and
@@ -249,8 +257,8 @@ A kernel or firmware update (e.g., upgrading Fedora) can also improve battery re
 
 ## Contributing
 
-Contributions are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for local
-setup, the validation suite, and the pull request process.
+Bug reports, feature ideas in Discussions, and bug-fix PRs for confirmed issues
+are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md) before opening a PR.
 
 ## Security
 
