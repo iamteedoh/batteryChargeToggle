@@ -1,7 +1,7 @@
 # Laptop Battery Charge Toggle (Linux)
 
 [![CI](https://github.com/iamteedoh/batteryChargeToggle/actions/workflows/ci.yml/badge.svg)](https://github.com/iamteedoh/batteryChargeToggle/actions/workflows/ci.yml)
-![License](https://img.shields.io/badge/license-GPL--3.0-blue)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-blue)](LICENSE)
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub%20Sponsors-%E2%9D%A4-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/iamteedoh)
 [![Patreon](https://img.shields.io/badge/Patreon-support-f96854?logo=patreon)](https://patreon.com/iamteedoh)
 [![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/iamteedoh)
@@ -10,7 +10,7 @@
 > **Contribution & Maintenance Policy:** This project is solo-maintained on a best-effort basis.
 > - **Bug fixes only:** Pull requests are only accepted for bugs that have a **confirmed** GitHub Issue first.
 > - **Feature requests:** Share ideas in [GitHub Discussions (Ideas)](https://github.com/iamteedoh/batteryChargeToggle/discussions/categories/ideas) — unsolicited feature PRs will be closed without review.
-> - **Want custom features?** Forking under the GPLv3 license is welcomed and encouraged (forks are self-supported).
+> - **Want custom features?** Forking under the AGPLv3 license is welcomed and encouraged (forks are self-supported).
 >
 > Please read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request.
 
@@ -267,21 +267,21 @@ Please report vulnerabilities privately as described in
 
 ## License
 
-This project is licensed under the GNU General Public License v3.0. See below for details.
+This project is licensed under the GNU Affero General Public License v3.0. See below for details.
 
 ```
 Copyright (C) 2026 Tito Valentin
 
 This program is free software: you can redistribute it and/or modify
-it under the terms of the GNU General Public License as published by
+it under the terms of the GNU Affero General Public License as published by
 the Free Software Foundation, either version 3 of the License, or
 (at your option) any later version.
 
 This program is distributed in the hope that it will be useful,
 but WITHOUT ANY WARRANTY; without even the implied warranty of
 MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the
-GNU General Public License for more details.
+GNU Affero General Public License for more details.
 
-You should have received a copy of the GNU General Public License
+You should have received a copy of the GNU Affero General Public License
 along with this program. If not, see <https://www.gnu.org/licenses/>.
 ```
